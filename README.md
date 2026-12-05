@@ -248,7 +248,3 @@ This project showcases:
 - **Tavily**: For the powerful search API
 - **Yahoo Finance**: For reliable financial data access
 - **Google Gemini**: For fast, cost-effective LLM inference
-
-**Built with ❤️ for the Fintech community**
-
-For questions or feedback, please open an issue on GitHub.
