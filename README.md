@@ -76,8 +76,6 @@ Perfect for demonstrating multi-agent system design, full-stack development skil
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/fakheramansuri8/Financial-Research-Assistant.git
-   cd Financial-Research-Assistant
    ```
 
 2. **Create virtual environment**
