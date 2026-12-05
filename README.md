@@ -76,6 +76,7 @@ Perfect for demonstrating multi-agent system design, full-stack development skil
 
 1. **Clone the repository**
    ```bash
+   git clone https://github.com/princekumar26o/AI-Powered-Financial-Research-Assistant
    ```
 
 2. **Create virtual environment**
